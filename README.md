@@ -9,12 +9,12 @@
 <br/>
 
 <a href="https://webmyze.com"><img src="https://img.shields.io/badge/Visit_Portfolio-webmyze.com-6366F1?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit Portfolio" /></a>
-<a href="https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME"><img src="https://img.shields.io/badge/LinkedIn-Connect_with_me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:sahil@webmyze.com"><img src="https://img.shields.io/badge/Email-Get_in_touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://www.linkedin.com/in/sahiloptimizer"><img src="https://img.shields.io/badge/LinkedIn-Connect_with_me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:iam.sahilkhan365@gmail.com"><img src="https://img.shields.io/badge/Email-Get_in_touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
 <br/><br/>
 
-<img src="https://img.shields.io/badge/📍_Based_in-New_Delhi,_India-0f172a?style=flat-square" alt="Location" />
+<img src="https://img.shields.io/badge/📍_Based_in_New_Delhi,_India-0f172a?style=flat-square" alt="Location" />
 <img src="https://img.shields.io/badge/💼_Founder-Webmyze-6366F1?style=flat-square" alt="Founder" />
 <img src="https://img.shields.io/badge/⚡_Experience-6+_Years-06b6d4?style=flat-square" alt="Experience" />
 
@@ -26,7 +26,7 @@
 
 Hey, I'm **Sahil** — a web developer and the founder of **[Webmyze](https://webmyze.com)**, a web design and development agency based in New Delhi.
 
-I've spent **6+ years** building websites that look sharp, load fast, and actually help businesses grow. I also work as a **white-label WordPress developer** for agencies that need a reliable development partner.
+I've spent **6+ years** building websites that look sharp, load fast, and actually help businesses grow. I also work as a **white-label Web developer** for agencies that need a reliable development partner.
 
 > 💡 _"Good design gets attention. Great engineering keeps it."_
 
@@ -112,8 +112,8 @@ Whether you need a **new website**, a **Shopify store**, a **custom web app**, o
 <div align="center">
 
 <a href="https://webmyze.com"><img src="https://img.shields.io/badge/Visit_Portfolio-webmyze.com-6366F1?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Visit Portfolio" /></a>
-<a href="https://www.linkedin.com/in/YOUR-LINKEDIN-USERNAME"><img src="https://img.shields.io/badge/LinkedIn-Connect_with_me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-<a href="mailto:sahil@webmyze.com"><img src="https://img.shields.io/badge/Email-sahil@webmyze.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+<a href="https://www.linkedin.com/in/sahiloptimizer"><img src="https://img.shields.io/badge/LinkedIn-Connect_with_me-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:iam.sahilkhan365@gmail.com"><img src="https://img.shields.io/badge/Email-iam.sahilkhan365@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
 <br/><br/>
 
